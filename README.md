@@ -24,6 +24,8 @@ npm run build
 ## زیرساخت Cloudflare
 
 - Worker API: `amooza-api`
+- API URL: `https://amooza-api.abbasshams61.workers.dev`
+- Health check: `https://amooza-api.abbasshams61.workers.dev/api/health`
 - D1 database: `amooza-db`
 - D1 binding در Worker: `DB`
 - شناسه D1: `47897d53-d80f-437c-adf5-f24214e7470d`
@@ -33,7 +35,7 @@ npm run build
 - `GET /api/health`
 - `GET /api/courses`
 
-برای فعال‌شدن نشانی عمومی `workers.dev`، یک‌بار صفحه Workers & Pages را در داشبورد Cloudflare باز کنید تا زیردامنه حساب ایجاد شود؛ سپس زیردامنه را برای Worker با نام `amooza-api` فعال کنید.
+نشانی عمومی `workers.dev` برای Worker با نام `amooza-api` فعال شده است.
 
 ## انتشار وب
 
